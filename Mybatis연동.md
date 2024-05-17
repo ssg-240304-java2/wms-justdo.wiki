@@ -1,10 +1,10 @@
 # 목차
-1. [resource 폴더구조](#resource-폴더구조)
-2. [Mybatis‐config.xml](#mybatisconfigxml)
-3. [MybatisTemplate.java](#mybatistemplatejava)
+1. [resource 폴더구조](#1.-resource-폴더구조)
+2. [Mybatis‐config.xml](#2.-mybatisconfigxml)
+3. [MybatisTemplate.java](#3.-mybatistemplatejava)
 ---
 
-# resource 폴더구조
+# 1. resource 폴더구조
 ```
 └─main
     ├─generated
@@ -30,7 +30,7 @@
 
 
 
-# Mybatis‐config.xml
+# 2. Mybatis‐config.xml
 ```
 <?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE configuration
@@ -70,7 +70,7 @@
 
 
 
-# MybatisTemplate.java
+# 3. MybatisTemplate.java
 ```
 package com.justdo.fruitfruit.common;
 
