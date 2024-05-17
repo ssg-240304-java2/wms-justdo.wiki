@@ -1,7 +1,7 @@
-## 목차
-1. [resource 폴더구조](resource-폴더구조)
-2. [Mybatis‐config.xml](Mybatis‐config.xml)
-3. [MybatisTemplate.java](MybatisTemplate.java)
+# 목차
+1. [resource 폴더구조](#resource-폴더구조)
+2. [Mybatis‐config.xml](#Mybatis‐config.xml)
+3. [MybatisTemplate.java](#MybatisTemplate.java)
 ---
 
 # resource 폴더구조
